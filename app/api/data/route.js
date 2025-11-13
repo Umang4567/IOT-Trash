@@ -14,7 +14,7 @@ export async function OPTIONS() {
     headers: corsHeaders,
   });
 }
-
+//123
 export async function GET() {
   return Response.json(latestData, {
     headers: corsHeaders,
